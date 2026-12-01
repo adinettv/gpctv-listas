@@ -488,14 +488,10 @@ https://5cf4a2c2512a2.streamlock.net/8016/8016/playlist.m3u8
 # ==================== RELIGIOSOS ====================
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dNIo9Or.png" group-title="RELIGIOSOS",ADinet TV
-https://adinet.gpcvox.com.br/tv/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/dNIo9Or.png" group-title="RELIGIOSOS",ADinet TV (Off)
 http://tv.gpcvox.com.br:8554/tv/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/dNIo9Or.png" group-title="RELIGIOSOS",ADinet TV (duckdns)
-http://adinet.duckdns.org:8554/tv/index.m3u8
-
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dNIo9Or.png" group-title="RELIGIOSOS",ADinet TV (Off)
+http://192.168.31.159:8554/tv/index.m3u8   
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/kvmHEbg.png" group-title="RELIGIOSOS",Spirit TV
 https://cdnlive.myspirit.tv/LS-ATL-43240-2/index.m3u8
@@ -611,8 +607,9 @@ https://tv01.zas.media:1936/rtntv/rtntv/cplaylist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2E79b2k.jpeg" group-title="RELIGIOSOS",RIT TV
 https://stream.ecast.com.br/rit-tv/tracks-v1a1/mono.m3u8
 
+#EXTINF:-1 tvg-logo="AQUI" group-title="RELIGIOSOS", (TEST)
+https://adinet.gpcvox.com.br/tv/index.m3u8
 
-#EXTINF:-1 tvg-logo="AQUI" group-title="RELIGIOSOS",
 #EXTINF:-1 tvg-logo="AQUI" group-title="RELIGIOSOS",
 #EXTINF:-1 tvg-logo="AQUI" group-title="RELIGIOSOS",
 #EXTINF:-1 tvg-logo="AQUI" group-title="RELIGIOSOS",
