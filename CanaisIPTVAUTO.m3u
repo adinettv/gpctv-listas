@@ -615,6 +615,8 @@ https://stream.ecast.com.br/rit-tv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="AQUI" group-title="RELIGIOSOS", (TEST)
 https://adinet.gpcvox.com.br/tv/index.m3u8
 
-#EXTINF:-1 tvg-logo="AQUI" group-title="RELIGIOSOS",
+#EXTINF:-1 tvg-logo="https://i.imgur.com/r7W1YXl.jpeg" group-title="RELIGIOSOS",CHUVA TV HD (Test)
+http://tv.gpcvox.com.br:8554/chuva/index.m3u8
+
 #EXTINF:-1 tvg-logo="AQUI" group-title="RELIGIOSOS",
 #EXTINF:-1 tvg-logo="AQUI" group-title="RELIGIOSOS",
