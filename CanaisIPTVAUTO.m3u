@@ -364,7 +364,9 @@ https://virtues.live:1936/tvmar/tvmar/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/PWgnaOn.png" group-title="VARIEDADES" TV Caipira
 https://video10.logicahost.com.br/caipira/caipira/main_stream.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="VARIEDADES" 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/r7W1YXl.jpeg" group-title="VARIEDADES" CHUVA TV HD
+http://tv.gpcvox.com.br:8554/chuva/index.m3u8
+
 #EXTINF:-1 tvg-logo="" group-title="VARIEDADES" 
 
 
